@@ -1,5 +1,15 @@
-/* Contact page layout & reusable card/form rules */
+/* Global box-sizing and section spacing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
+.contact-page section {
+  margin-block: 2rem;
+}
+
+/* Contact page layout & reusable card/form rules */
 .contact-hero {
   text-align: center;
   padding-bottom: 1rem;
@@ -75,15 +85,22 @@
 .form-group textarea {
   width: 100%;
   padding: 0.65rem;
-  border: 1px solid #888;
+  border: 1px solid #555;
   border-radius: 4px;
   font-family: var(--body-font);
   font-size: 1rem;
 }
 
+.form-group input[type="text"]:focus-visible,
+.form-group input[type="email"]:focus-visible,
+.form-group textarea:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
 /* Radio button fieldset */
 fieldset {
-  border: 1px solid #888;
+  border: 1px solid #555;
   border-radius: 4px;
   padding: 0.75rem 1rem;
   display: flex;
@@ -106,6 +123,11 @@ legend {
   cursor: pointer;
 }
 
+.radio-option input,
+.checkbox-option input {
+  flex-shrink: 0;
+}
+
 /* Submit button */
 .submit-btn {
   align-self: flex-start;
@@ -123,4 +145,9 @@ legend {
 .submit-btn:hover,
 .submit-btn:focus {
   background-color: var(--accent1-color);
+}
+
+.submit-btn:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
 }
