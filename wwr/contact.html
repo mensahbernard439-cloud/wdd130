@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home | Dry Oar Rafting Company</title>
+
+    <meta name="description" content="Welcome to Dry Oar Rafting Company. Experience exciting whitewater rafting adventures and safe river expeditions.">
+
+    <meta name="author" content="Bernard Martey Mensah">
+
+    <link rel="stylesheet" href="../week05/styles/rafting.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <img src="images/logo.jpg" alt="Dry Oar Rafting Logo">
+
+        <nav aria-label="Main Navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html" aria-current="page">Contact Us</a>
+        </nav>
+
+    </header>
+
+    <!-- Main Content -->
+    <main class="contact-page">
+
+        <!-- Contact Hero -->
+        <section class="contact-hero">
+
+            <h1>Welcome to Dry Oar Rafting Company</h1>
+
+            <p>
+                Have a question about upcoming river runs, group bookings,
+                or our website? Reach out to our team below.
+            </p>
+
+        </section>
+
+        <!-- Company Information -->
+        <section class="company-info" aria-labelledby="company-info-heading">
+
+            <h2 id="company-info-heading">Company Information</h2>
+
+            <div class="company-grid">
+
+                <address class="contact-details">
+
+                    <p>
+                        <strong>Address:</strong>
+                        412 Riverfront Way, Moab, UT 84532
+                    </p>
+
+                    <p>
+                        <strong>Phone:</strong>
+                        <a href="tel:+14355550194">(435) 555-0194</a> /
+                        <a href="tel:+14355550198">(435) 555-0198</a>
+                    </p>
+
+                    <p>
+                        <strong>Email:</strong>
+                        <a href="mailto:info@dryoarrafting.example">
+                            info@dryoarrafting.example
+                        </a>
+                    </p>
+
+                </address>
+
+                <div class="map-container">
+
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.7!2d-109.5498!3d38.5733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzjCsDM0JzIzLjkiTiAxMDnCsDMyJzU5LjMiVw!5e0!3m2!1sen!2sus!4v1700000000000" width="600" height="350" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Dry Oar Rafting Location Map">
+                    </iframe>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Team Section -->
+        <section class="team-section" aria-labelledby="team-heading">
+
+            <h2 id="team-heading">Meet Our Team</h2>
+
+            <div class="team-grid">
+
+                <figure class="employee-card">
+
+                    <img src="../week05/images/employee-1.jpg" alt="Portrait of Maya Lin, Lead River Guide">
+
+                    <figcaption>
+                        <strong>Maya Lin</strong> — Lead River Guide
+                    </figcaption>
+
+                </figure>
+
+                <figure class="employee-card">
+
+                    <img src="../week05/images/employee-2.jpg" alt="Portrait of Devon Brooks, Operations Manager">
+
+                    <figcaption>
+                        <strong>Devon Brooks</strong> — Operations Manager
+                    </figcaption>
+
+                </figure>
+
+                <figure class="employee-card">
+
+                    <img src="../week05/images/employee-3.jpg" alt="Portrait of Samira Patel, Guest Relations Coordinator">
+
+                    <figcaption>
+                        <strong>Samira Patel</strong> — Guest Relations Coordinator
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-form-section" aria-labelledby="form-heading">
+
+            <h2 id="form-heading">Send Us a Message</h2>
+
+            <form class="contact-form" action="#" method="post">
+
+                <!-- Full Name -->
+                <div class="form-group">
+
+                    <label for="user-name">Full Name</label>
+
+                    <input type="text" id="user-name" name="user_name" required autocomplete="name">
+
+                </div>
+
+                <!-- Email Address -->
+                <div class="form-group">
+
+                    <label for="user-email">Email Address</label>
+
+                    <input type="email" id="user-email" name="user_email" required autocomplete="email">
+
+                </div>
+
+                <!-- Purpose of Message -->
+                <fieldset class="form-group">
+
+                    <legend>Purpose of Message</legend>
+
+                    <label for="general-inquiry" class="radio-option">
+
+                        <input type="radio" id="general-inquiry" name="message_purpose" value="general-inquiry" required>
+
+                        General Inquiry
+
+                    </label>
+
+                    <label for="reservation-question" class="radio-option">
+
+                        <input type="radio" id="reservation-question" name="message_purpose" value="reservation-question">
+
+                        Reservation Question
+
+                    </label>
+
+                    <label for="website-suggestion" class="radio-option">
+
+                        <input type="radio" id="website-suggestion" name="message_purpose" value="website-suggestion">
+
+                        Website Suggestion
+
+                    </label>
+
+                </fieldset>
+
+                <!-- Message -->
+                <div class="form-group">
+
+                    <label for="message-body">Message</label>
+
+                    <textarea id="message-body" name="message_body" rows="5" required></textarea>
+
+                </div>
+
+                <!-- Newsletter Subscription -->
+                <div class="form-group checkbox-group">
+
+                    <label for="newsletter" class="checkbox-option">
+
+                        <input type="checkbox" id="newsletter" name="newsletter_subscribe" value="yes">
+
+                        Please subscribe me to the monthly newsletter
+
+                    </label>
+
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="submit-btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            &copy; 2026 | Dry Oar Rafting Company | Bernard Martey Mensah
+        </p>
+
+        <nav class="socialmedia" aria-label="Social Media">
+
+            <a href="https://facebook.com">
+                <img src="images/facebook.png" alt="Facebook">
+            </a>
+
+            <a href="https://twitter.com">
+                <img src="images/twitter.png" alt="Twitter">
+            </a>
+
+            <a href="https://instagram.com">
+                <img src="images/instagram.png" alt="Instagram">
+            </a>
+
+        </nav>
+
+    </footer>
+
+</body>
+
+</html>
