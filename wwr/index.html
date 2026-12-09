@@ -1,12 +1,11 @@
-```html
 <!DOCTYPE html>
 <html lang="en-US">
 
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dry Oar Rafting Company | Home</title>
-  <meta name="description" content="Welcome to Dry Oar Rafting Company. Experience thrilling whitewater adventures and safe river expeditions.">
+  <title>Home | Dry Oar Rafting Company</title>
+  <meta name="description" content="[Write a 1-sentence description of Dry Oar Rafting Company]">
   <meta name="author" content="Bernard Martey Mensah">
   <link rel="stylesheet" href="styles/rafting.css">
 </head>
@@ -14,9 +13,9 @@
 <body>
 
   <header>
-    <img src="images/logo.webp" alt="Dry Oar Rafting Logo" width="150">
-    <nav>
-      <a href="index.html">Home</a>
+    <img src="images/logo.jpg" alt="Dry Oar Rafting Logo">
+    <nav aria-label="Main Navigation">
+      <a href="index.html" aria-current="page">Home</a>
       <a href="about.html">About Us</a>
       <a href="trips.html">Trips</a>
       <a href="contact.html">Contact Us</a>
@@ -24,36 +23,65 @@
   </header>
 
   <main>
+
+    <!-- 1. Hero Section -->
     <div class="hero">
-      <img src="images/hero.jpg" alt="Whitewater rafting expedition">
-      <h1>Welcome to Dry Oar Rafting</h1>
+      <img src="images/hero.jpg" alt="[Describe your hero rafting photo]">
+      <h1>[Your Main Welcome Headline]</h1>
       <article>
-        <img src="images/happy-client.jpg" alt="Rafting customers">
-        <p>Your ultimate destination for thrilling whitewater adventures, expert guides, and unforgettable river experiences.</p>
+        <p>[Short welcome message inviting visitors to explore your river adventures]</p>
+        <a class="cta-link" href="trips.html">Explore Our Trips</a>
       </article>
     </div>
 
-    <section>
-      <h2>Explore Our Trips</h2>
-      <p>Discover our wide selection of guided river trips tailored for beginners and adrenaline seekers alike. Find your next great outdoor escape with us.</p>
+    <!-- 2. Newsletter Signup -->
+    <section class="newsletter-section">
+      <h2>Join Our River Newsletter</h2>
+      <form class="contact-form" action="#" method="post">
+        <div class="form-group">
+          <label for="sub-name">Full Name</label>
+          <input type="text" id="sub-name" name="sub_name" required autocomplete="name">
+        </div>
+        <div class="form-group">
+          <label for="sub-email">Email Address</label>
+          <input type="email" id="sub-email" name="sub_email" required autocomplete="email">
+        </div>
+        <button type="submit" class="submit-btn">Subscribe</button>
+      </form>
     </section>
 
-    <section>
-      <h2>Why Choose Us?</h2>
-      <p>We combine professional guide expertise, top-tier safety equipment, and breathtaking river routes to ensure an unforgettable journey every single time.</p>
+    <!-- 3. Two-Column Feature Grid -->
+    <section class="home-grid">
+      <article class="home-card">
+        <img src="images/adventure1.jpg" alt="[Describe first featured photo]">
+        <h3>[Feature 1 Heading, e.g., Guided Whitewater Thrills]</h3>
+        <p>[2–3 sentences describing your river trips and rapids]</p>
+      </article>
+
+      <article class="home-card">
+        <img src="images/adventure2.jpg" alt="[Describe second featured photo]">
+        <h3>[Feature 2 Heading, e.g., Top-Tier Safety & Gear]</h3>
+        <p>[2–3 sentences describing your guides and equipment]</p>
+      </article>
     </section>
+
   </main>
 
   <footer>
-    <p>©2026 • Dry Oar Rafting Company • Bernard Martey Mensah</p>
-    <nav class="socialmedia">
-      <a href="https://facebook.com" target="_blank" rel="noopener"><img src="images/facebook.png" alt="Facebook"></a>
-      <a href="https://twitter.com" target="_blank" rel="noopener"><img src="images/twitter.png" alt="Twitter"></a>
-      <a href="https://instagram.com" target="_blank" rel="noopener"><img src="images/instagram.png" alt="Instagram"></a>
+    <p>&copy; 2026 | Dry Oar Rafting Company | Bernard Martey Mensah</p>
+    <nav class="socialmedia" aria-label="Social Media">
+      <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+        <img src="images/facebook.png" alt="Facebook">
+      </a>
+      <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
+        <img src="images/twitter.png" alt="Twitter">
+      </a>
+      <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+        <img src="images/instagram.png" alt="Instagram">
+      </a>
     </nav>
   </footer>
 
 </body>
 
 </html>
-```
