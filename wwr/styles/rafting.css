@@ -441,3 +441,101 @@ footer p {
 .home-grid {
   grid-template-columns: 1fr;
 }
+
+/* Call-to-action button/link */
+.cta-link {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.65rem 1.25rem;
+  background-color: var(--primary-color);
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.cta-link:hover {
+  background-color: var(--accent1-color);
+  color: var(--secondary-color);
+}
+
+/* Home grid and cards */
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  padding: 2rem 1rem;
+}
+
+.home-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 0.75rem;
+}
+
+/* Newsletter form layout */
+.newsletter-section form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: grid;
+  gap: 1rem;
+  text-align: left;
+}
+
+.newsletter-section input {
+  width: 100%;
+  padding: 0.6rem;
+}
+
+.newsletter-section button {
+  padding: 0.75rem 1.25rem;
+  background-color: var(--primary-color);
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Trips grid, cards, and comparison table */
+.trips-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  padding: 2rem 1rem;
+}
+
+.trip-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  margin-bottom: 0.75rem;
+}
+
+.trips-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  text-align: left;
+}
+
+.trips-table th,
+.trips-table td {
+  padding: 0.75rem;
+  border: 1px solid var(--accent1-color);
+}
+
+.trips-table th {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+.home-grid,
+.trips-grid {
+  grid-template-columns: 1fr;
+}
+
+.trips-table {
+  display: block;
+  overflow-x: auto;
+}
